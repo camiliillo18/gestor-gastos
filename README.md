@@ -1,16 +1,64 @@
-# React + Vite
+# 💰 Gestor de Gastos (Expense Tracker)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Una aplicación web sencilla y moderna para llevar el control de tus ingresos y gastos personales. Desarrollada con **React** y **Vite**, enfocada en la gestión de estado y persistencia de datos.
 
-Currently, two official plugins are available:
+![Vista Previa App](public/imgs/Main.jpg)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## 🚀 Características
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Balance en tiempo real:** Cálculo automático del total disponible.
+* **Desglose:** Visualización separada de Ingresos (verde) y Gastos (rojo).
+* **Historial:** Lista de transacciones con indicador visual de tipo.
+* **Gestión:** Añadir y eliminar transacciones fácilmente.
+* **Persistencia:** Los datos se guardan en el `localStorage` del navegador, por lo que no se pierden al recargar.
+* **Diseño Adaptable:** Soporte para **Modo Oscuro / Claro** según la configuración de tu sistema.
 
-## Expanding the ESLint configuration
+## 🛠️ Tecnologías Utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **React (Vite):** Librería principal para la interfaz.
+* **JavaScript (ES6+):** Lógica de arrays (`map`, `filter`, `reduce`).
+* **CSS3:** Estilos personalizados con variables CSS y diseño responsive.
+* **LocalStorage API:** Para almacenamiento de datos en el cliente.
+
+## 📚 Conceptos de React Aplicados
+
+Este proyecto fue creado con fines educativos para practicar:
+* **Hooks:** `useState` para el estado y `useEffect` para los efectos secundarios (persistencia).
+* **Componentes:** Arquitectura modular (`Balance`, `TransactionList`, etc.).
+* **Props & State:** Flujo de datos unidireccional y comunicación Hijo ➡️ Padre.
+* **Listas y Keys:** Renderizado dinámico de arrays.
+* **Formularios:** Manejo de inputs controlados.
+
+## 📂 Estructura del Proyecto
+
+```text
+src/
+ ├── components/
+ │    ├── AddTransaction.jsx   # Formulario de entrada
+ │    ├── Balance.jsx          # Muestra el total
+ │    ├── IncomeExpenses.jsx   # Cajas de Ingresos/Gastos
+ │    └── TransactionList.jsx  # Historial y botón de borrar
+ ├── App.jsx                   # Lógica principal y Estado
+ ├── index.css                 # Estilos globales
+ └── main.jsx                  # Punto de entrada
+``` 
+ 
+## 🔧 Instalación y Uso
+
+Si quieres correr este proyecto en tu máquina local:
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone https://github.com/camiliillo18/gestor-gastos.git
+   ```
+
+2. **Instalar dependencias:**
+   ```bash
+   cd gestor-gastos
+   npm install
+   ```
+3. **Iniciar el servidor de desarrollo:**
+    ```bash
+   npm run dev
+   ```
