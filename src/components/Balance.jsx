@@ -9,7 +9,7 @@ function Balance({transactions}) {
     return (
         <div>
             <h2>Balance</h2>
-            <p>El balance total es: {total}</p>
+            <p>El balance total es: {total}€</p>
         </div>
     )
 }

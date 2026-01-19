@@ -20,8 +20,8 @@ function IncomeExpenses({transactions}) {
     return (
         <div>
             <h2>Income Expenses</h2>
-            <p>Total de Ingresos: <span style={{color:"green"}}>{incomes} €</span></p>
-            <p>Total de Gastos: <span style={{color:"red"}}>{expenses} €</span></p>
+            <p>Total de Ingresos: <span style={{color:"green"}}>{incomes}€</span></p>
+            <p>Total de Gastos: <span style={{color:"red"}}>{expenses}€</span></p>
         </div>
     )
 }
